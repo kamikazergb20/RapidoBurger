@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.RapidoBurger" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/orange_primary</item>
+        <item name="colorPrimaryDark">@color/orange_dark</item>
+        <item name="colorAccent">@color/orange_primary</item>
+        <item name="android:windowBackground">@color/background</item>
+    </style>
+</resources>
